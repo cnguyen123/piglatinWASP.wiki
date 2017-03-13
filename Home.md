@@ -57,7 +57,7 @@ Welcome to the piglatinWASP wiki!
 * Chanh: Connect to travis to experience with continuous integration. 
 
 ## 2. What went well?
-* Chanh: The Travis is work well and pretty easy to control. 
+* Chanh: The Travis works well and pretty easy to control. 
 
 ## 3. What would you like to improve or do differently? 
 * Chanh: Not at all. The thing is working conveniently through the development tool chain 

@@ -55,25 +55,33 @@ Welcome to the piglatinWASP wiki!
 
 ## 1. What you have done in this iteration?
 * Chanh: Connect to travis to experience with continuous integration. 
+* Jiexiong: Clean up git repo and merge branches. Now all previous mentioned 11 issues have been solved.
 
 ## 2. What went well?
 * Chanh: The Travis works well and pretty easy to control. 
+* Jiexoing: The same.
 
 ## 3. What would you like to improve or do differently? 
 * Chanh: Not at all. The thing is working conveniently through the development tool chain 
+* Jiexiong: Have pretty much achieved features that can think of now.
 
 ## 4. What surprised you?
 * Chanh: The simple but much efficient connection between Travis and project from Github.
+* Jiexiong: Quite convenient to set up Travis.
 
 # Summary
 ## 1. Was it worthwhile? 
-* Chanh: I took a little bit more than 4*4 hours for this assignment since I haven't much experience with the tool chain, however, it's really interesting. I learnt alot.
+* Chanh: I took a little bit more than 4*4 hours for this assignment since I haven't much experience with the tool chain, however, it's really interesting. I learnt a lot.
+* Jiexiong: In general, almost zero background for this assignment plus no experience in Java. Manage to make general idea works, fell pretty nice, :-) I think we may be the teammates with farthest distance in real world, benefit a lot from using git tools.
 
 ## 2. Too easy or too difficult? 
 * Chanh: Difficult to say. If we investigate more in the detail of each and every part, it is not easy.
+* Jiexiong: As never tried before, cannot say it is too easy.
 
 ## 3. Do you have suggestions for improvements? 
 * Chanh: We can use this for future final project if it requires working in team.
+* Jiexiong: Collaborating through git is very handful.
 
 ## 4. How much of the optional tasks did you do? 
 * Chanh: not too much.
+* Jiexiong: The same.

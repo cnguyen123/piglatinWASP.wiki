@@ -50,3 +50,30 @@ Welcome to the piglatinWASP wiki!
 ## 4. What surprised you?
 * Chanh: This github tool is really helpful!!!
 * Jiexiong: Branch manage is really nice!!!
+
+# Iteration 4 (Continuous Integration)
+
+## 1. What you have done in this iteration?
+* Chanh: Connect to travis to experience with continuous integration. 
+
+## 2. What went well?
+* Chanh: The Travis is work well and pretty easy to control. 
+
+## 3. What would you like to improve or do differently? 
+* Chanh: Not at all. The thing is working conveniently through the development tool chain 
+
+## 4. What surprised you?
+* Chanh: The simple but much efficient connection between Travis and project from Github.
+
+# Summary
+## 1. Was it worthwhile? 
+* Chanh: I took a little bit more than 4*4 hours for this assignment since I haven't much experience with the tool chain, however, it's really interesting. I learnt alot.
+
+## 2. Too easy or too difficult? 
+* Chanh: Difficult to say. If we investigate more in the detail of each and every part, it is not easy.
+
+## 3. Do you have suggestions for improvements? 
+* Chanh: We can use this for future final project if it requires working in team.
+
+## 4. How much of the optional tasks did you do? 
+* Chanh: not too much.

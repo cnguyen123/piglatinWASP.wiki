@@ -19,15 +19,19 @@ Welcome to the piglatinWASP wiki!
 # Iteration 2 (Test-Driven Development)
 ## 1. What you have done in this iteration?
 * Chanh: Builing several test cases for main functions (translate English to Pig and decoding Pig latin to English). Try to push many time and create new branch, push and merge many time.
+* Jiexiong: Added several features opened in issues. For example, deal with multiple words and read file.
 
 ## 2. What went well?
 * Chanh: Coding is rather easy again. However, it is a bit tough to control the conflict when merging. 
+* Jiexiong: Gradually getting familiar of commands of git.
 
 ## 3. What would you like to improve or do differently? 
 * Chanh: Nothing, everything is perfect :)
+* Jiexiong: Add a TTS function to make the program talk with pig lattin.
 
 ## 4. What surprised you?
 * Chanh: This github tool is really helpful!!!
+* Jiexiong: This github tool is really helpful!!!
 
 # Iteration 3 (Code Review)
 

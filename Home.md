@@ -37,12 +37,16 @@ Welcome to the piglatinWASP wiki!
 
 ## 1. What you have done in this iteration?
 * Chanh: Push new feature translate from Piglatin to English. Request for code review, and review source code of coauthor.
+* Jiexiong: Spent a lot of time try to find a handy lib for TTS. Because not really working with Java before, it is quite confusing at the beginning. 
 
 ## 2. What went well?
 * Chanh: Coding is rather easy again. 
+* Jiexiong: Adding new features went quite well. 
 
 ## 3. What would you like to improve or do differently? 
 * Chanh: Nothing, everything is perfect :)
+* Jiexiong: Merge with Chanh's branch.
 
 ## 4. What surprised you?
 * Chanh: This github tool is really helpful!!!
+* Jiexiong: Branch manage is really nice!!!

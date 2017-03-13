@@ -80,7 +80,7 @@ Welcome to the piglatinWASP wiki!
 
 ## 3. Do you have suggestions for improvements? 
 * Chanh: We can use this for future final project if it requires working in team.
-* Jiexiong: Collaborating through git is very handful.
+* Jiexiong: Collaborating through git is very helpful, maybe nice to be used in future assignment.
 
 ## 4. How much of the optional tasks did you do? 
 * Chanh: not too much.

@@ -28,3 +28,17 @@ Welcome to the piglatinWASP wiki!
 
 ## 4. What surprised you?
 * Chanh: This github tool is really helpful!!!
+
+# Iteration 3 (Code Review)
+
+## 1. What you have done in this iteration?
+* Chanh: Push new feature translate from Piglatin to English. Request for code review, and review source code of coauthor.
+
+## 2. What went well?
+* Chanh: Coding is rather easy again. 
+
+## 3. What would you like to improve or do differently? 
+* Chanh: Nothing, everything is perfect :)
+
+## 4. What surprised you?
+* Chanh: This github tool is really helpful!!!

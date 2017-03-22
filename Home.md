@@ -69,6 +69,12 @@ Welcome to the piglatinWASP wiki!
 * Chanh: The simple but much efficient connection between Travis and project from Github.
 * Jiexiong: Quite convenient to set up Travis.
 
+## 5. Review  Samuel Scheidegger’s product
+> Is it easy to install? Does it work? Is there
+something in the code or documentation that could be improved? Identify some detail you would
+like to improve
+* The product is easy to install. However, following the document README with ant run command, user cannot input their own word to be translated. Please update the document to show user how to do.
+* Product has some minor errors, for example, unable to translate the words starting with 'y' and 'u'. We have changed a bit in two functions isConsonant and isVowel to correct the problems.
 # Summary
 ## 1. Was it worthwhile? 
 * Chanh: I took a little bit more than 4*4 hours for this assignment since I haven't much experience with the tool chain, however, it's really interesting. I learnt a lot.
